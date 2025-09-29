@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <!-- Icon -->
+    <link rel="icon" href="Skjermbilde 2025-09-28 kl. 22.55.19.png" />
+
+    <link rel="stylesheet" href="style.css" />
+    <title>Portfolio</title>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="Skjermbilde 2025-09-28 kl. 22.55.19.png" />
+        <a href="/"></a>
+      </div>
+
+      <nav>
+        <a href="#">Hjem</a>
+        <a href="#about">Om meg</a>
+        <a href="#skill">Skill</a>
+        <a href="#project">Prosjekter</a>
+        <a href="#contact">kontakt</a>
+      </nav>
+
+      <div class="extra-nav">
+        <a href="mailto:Emma.sellevoll@gmail.com"> <button>Min Email</button></a> 
+      </div>
+
+      <div id="menu" class="hamburger-menu">
+        <svg
+          width="35px"
+          height="35px"
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M4 18L20 18"
+            stroke="#ffffff"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+          <path
+            d="M4 12L20 12"
+            stroke="#ffffff"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+          <path
+            d="M4 6L20 6"
+            stroke="#ffffff"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+
+      <!-- Mobile Nav -->
+      <div id="nav-mobile" class="mobile-nav">
+        <div id="close-mobile" class="close">
+          <svg
+            width="800px"
+            height="800px"
+            viewBox="0 0 32 32"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <defs>
+              <style>
+                .cls-1 {
+                  fill: none;
+                  stroke: #ffffff;
+                  stroke-linecap: round;
+                  stroke-linejoin: round;
+                  stroke-width: 2px;
+                }
+              </style>
+            </defs>
+
+            <title />
+
+            <g id="cross">
+              <line class="cls-1" x1="7" x2="25" y1="7" y2="25" />
+
+              <line class="cls-1" x1="7" x2="25" y1="25" y2="7" />
+            </g>
+          </svg>
+        </div>
+        <ul>
+          <li><a class="nav-link" href="#">Hjem</a></li>
+          <li><a class="nav-link" href="#about">Om meg</a></li>
+          <li><a class="nav-link" href="#skilll">Skilll</a></li>
+          <li><a class="nav-link" href="#project">Prosjekter</a></li>
+          <li><a class="nav-link" href="#contact">Kontakt</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="content">
+          <svg viewBox="0 0 1500 500" data-aos="fade-down">
+            <text x="50%" y="50%" text-anchor="middle">Emma Sellevoll</text>
+          </svg>
+          <h1 data-aos="zoom-in-up">
+            Leverer tilpassede frontend-løsninger som  <span>Skiller seg ut</span>
+          </h1>
+          <button data-aos="zoom-out"><span>Vis mitt arbeid</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container">
+        <div class="content">
+          <h1 data-aos="zoom-in-down" data-aos-delay="300" class="title">
+            Om meg
+          </h1>
+          <div class="about-me">
+            <div data-aos="zoom-out-right" data-aos-delay="300" class="profile">
+              <div class="image-box">
+                <img src="IMG_4096.png" alt="profile" />
+              </div>
+            </div>
+
+            <div
+              data-aos="zoom-in-left"
+              data-aos-delay="300"
+              class="description"
+            >
+              <div class="name-role">
+                <h1>Emma</h1>
+                <div class="role">
+                  <h2>Front-End Developer</h2>
+                </div>
+              </div>
+              <p>
+                Jeg er en bachelorstudent i informasjonsvitenskap ved UIB, 
+                med en genuin interesse for å utvikle digitale løsninger som er både brukervennlige og meningsfulle.
+                Gjennom studiet har jeg fått en solid forståelse for samspillet mellom teknologi og design, og jeg motiveres 
+                av å skape løsninger som forenkler hverdagen og gir en god opplevelse for brukeren. 
+                <br />
+                <br />
+                Jeg trives med å jobbe i kreative prosesser der jeg kan kombinere teknisk innsikt med 
+                designforståelse og problemløsning. Jeg er nysgjerrig av natur og liker å stille spørsmål,
+                teste ideer og finne frem til løsninger som fungerer i praksis. I teamarbeid bidrar jeg med 
+                nytenkning, samarbeidsevne og et fokus på helheten – slik at resultatet både blir funksjonelt, 
+                estetisk og relevant. Erfaring fra prosjektarbeid, prototyping og brukertesting har lært meg 
+                å se verdien av å inkludere brukeren tidlig i prosessen.
+                <br />
+                <br />
+                Målet mitt er å videreutvikle meg som front-end utvikler og ta del i prosjekter der 
+                kreativitet møter teknologi. Jeg ønsker å bidra i arbeid der jeg kan kombinere min 
+                faglige bakgrunn med et engasjement for gode brukeropplevelser, og ser spesielt etter 
+                muligheter der jeg kan være med å forme løsninger som ikke bare løser problemer, 
+                men som også inspirerer og engasjerer.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skill" class="skill">
+      <div class="container">
+        <div class="content">
+          <h1 data-aos="zoom-in-down" data-aos-delay="300" class="title">
+            Skill</h1>
+            <h4 data-aos="zoom-in-down" data-aos-delay="300">Både Back-end og Front-End </h4> 
+                
+
+          <div class="skills" data-aos-delay="500">
+            <div data-aos="zoom-in-down" class="skill-box">
+                <a href="https://en.wikipedia.org/wiki/HTML5" target="_blank" rel="noopener noreferrer">  
+                    <img src="Skjermbilde 2025-09-28 kl. 22.33.22.png" alt="html" />
+                </a>
+            </div>
+
+            <div data-aos="zoom-in-down" class="skill-box">
+                <a href="https://en.wikipedia.org/wiki/CSS" target="_blank" rel="noopener noreferrer">  
+                    <img src="Skjermbilde 2025-09-28 kl. 22.34.04.png" alt="css" />
+                </a>
+            </div>
+
+            <div data-aos="zoom-in-down" class="skill-box">
+                <a href="https://en.wikipedia.org/wiki/JavaScript" target="_blank" rel="noopener noreferrer">  
+                    <img src="Skjermbilde 2025-09-28 kl. 22.34.45.png" alt="javascript" />
+                </a>
+            </div>
+
+            <div data-aos="zoom-in-down" class="skill-box">
+                <a href="https://en.wikipedia.org/wiki/Python" target="_blank" rel="noopener noreferrer">  
+                    <img src="Skjermbilde 2025-09-28 kl. 22.35.08.png" alt="typescript" />
+                </a>
+            </div>
+
+            <div data-aos="zoom-in-down" class="skill-box">
+                <a href="https://no.wikipedia.org/wiki/Java_(programmeringsspråk)" target="_blank" rel="noopener noreferrer">  
+                    <img src="Skjermbilde 2025-09-28 kl. 22.35.48.png" alt="react" />
+                </a>
+            </div>
+
+            <div data-aos="zoom-in-down" class="skill-box">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer">  
+                    <img src="Skjermbilde 2025-09-28 kl. 22.39.23.png" alt="next" />
+                </a>
+            </div>
+
+            <div data-aos="zoom-in-down" class="skill-box">
+                <a href="https://en.wikipedia.org/wiki/Figma" target="_blank" rel="noopener noreferrer">  
+                    <img src="Skjermbilde 2025-09-28 kl. 22.40.13.png" alt="alpinejs" />
+                </a>
+            </div>
+
+            <div data-aos="zoom-in-down" class="skill-box">
+                <a href="https://en.wikipedia.org/wiki/SQL" target="_blank" rel="noopener noreferrer">  
+                    <img src="Skjermbilde 2025-09-28 kl. 22.41.53.png" alt="tailwind" />
+                </a>
+            </div>
+            <div data-aos="zoom-in-down" class="skill-box">
+                <a href="https://en.wikipedia.org/wiki/XML" target="_blank" rel="noopener noreferrer">  
+                    <img src="Skjermbilde 2025-09-28 kl. 22.52.31.png" alt="mysql" />
+                </a>
+            </div>
+
+            <div data-aos="zoom-in-down" class="skill-box">
+                <a href="https://en.wikipedia.org/wiki/JSON" target="_blank" rel="noopener noreferrer">  
+                    <img src="Skjermbilde 2025-09-28 kl. 22.47.23.png" alt="postgresql" />
+                </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="project" class="project">
+      <div class="container">
+        <div class="content">
+          <h1 data-aos="zoom-in-down" data-aos-delay="300" class="title">
+            Prosjekter
+          </h1>
+
+          <div class="projects">
+            <div data-aos="zoom-in-down" data-aos-delay="300" class="card">
+              <img src="Skjermbilde 2025-09-29 kl. 17.10.15.png" alt="project" />
+
+              <div class="description">
+                <h1>Smart Workflow Orchestrator</h1>
+                <p>
+                    En fullstack web-app som lar små team lage og kjøre flertrinns arbeidsflyter,
+                     med sanntidssporing og automatisert fremdrift.
+                </p>
+                <div class="action">
+                  <button>Github</button>
+                  <button>Demo</button>
+                </div>
+              </div>
+            </div>
+            <div data-aos="zoom-in-down" data-aos-delay="400" class="card">
+              <img src="Skjermbilde 2025-09-29 kl. 20.26.17.png" alt="project" />
+
+              <div class="description">
+                <h1>Pizza Website</h1>
+                <p>
+                    En moderne, responsiv énside-nettside i New York-stil for pizzarestaurant, 
+                    med fokus på intuitiv navigasjon og høy ytelse. (bygget i ren HTML/CSS/JS)
+                </p>
+                <div class="action">
+                    <button type="button" onclick="window.open('https://github.com/emmasellevoll-cyber/NewYourk_pizza.git')">
+                        GitHub
+                      </button>
+                      
+                    <button type="button" onclick="window.open('https://emmasellevoll-cyber.github.io/NewYourk_pizza/')">
+                            Demo
+                        </button>
+                </div>
+              </div>
+            </div>
+            <div data-aos="zoom-in-down" data-aos-delay="500" class="card">
+              <img src="Skjermbilde 2025-09-29 kl. 22.59.57.png" alt="project" />
+
+              <div class="description">
+                <h1>IssueForge</h1>
+                <p>
+                    Planlagt prosjekt: Målet er å bygge en moderne, fullstack Jira-klone med Next.js, 
+                    Prisma og PostgreSQL, med støtte for autentisering, RBAC, sanntidsfunksjonalitet og CI/CD.
+                </p>
+                <div class="action">
+                </div>
+              </div>
+            </div>
+            <div data-aos="zoom-in-down" data-aos-delay="300" class="card">
+              <img src="Skjermbilde 2025-09-29 kl. 18.51.28.png" alt="project" />
+
+              <div class="description">
+                <h1>Weather Forecast</h1>
+                <p>
+                    En vær-app som lar deg søke etter byer og få opp temperatur og værbeskrivelse. 
+                    Appen er fortsatt under utvikling,
+                    men målet er å bruke OpenWeather API for å hente oppdatert informasjon.
+                </p>
+                <div class="action">
+                </div>
+              </div>
+            </div>
+            <div data-aos="zoom-in-down" data-aos-delay="400" class="card">
+              <img src="UiB_PositivEmblem.png" alt="project" />
+
+              <div class="description">
+                <h1>Plan-Norge</h1>
+                <p>
+                Utviklet CRM- og marketing automation-løsninger med fokus på dialogsystemet. 
+                Prosjektet styrket brukervennlighet og samhandling med givere gjennom målrettet kommunikasjon. Karakter: A.
+                </p>
+                <div class="action">
+                  <button type="button" onclick="window.open('https://github.com/emmasellevoll-cyber/Info110.git')">
+                    Les</button>
+                </div>
+              </div>
+            </div>
+            <div data-aos="zoom-in-down" data-aos-delay="500" class="card">
+              <img src="UiB_PositivEmblem.png" alt="project" />
+
+              <div class="description">
+                <h1>HCI - Brukertesting</h1>
+                <p>
+                    Analyserte og sammenlignet ulike systemer for studentaktiviteter. 
+                    Arbeidet bestod i å vurdere løsninger og identifisere den mest brukervennlige og effektive. Karakter: A.
+                </p>
+                <div class="action">
+                  <button>Les</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="content">
+          <h1 data-aos="zoom-in-down" data-aos-delay="300" class="title">
+            Kontakt
+          </h1>
+
+          <form
+            data-aos="zoom-in-down"
+            data-aos-delay="300"
+            class="contact-form"
+          >
+            <div class="input">
+              <input type="text" placeholder="Name..." />
+              <input type="email" placeholder="Email..." />
+              <input type="number" placeholder="Phone..." />
+              <input type="text" placeholder="Subject..." />
+            </div>
+            <textarea name="message" placeholder="Message..."></textarea>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div data-aos="fade-up" data-aos-duration="1000" class="container">
+        <div class="profile">
+          <div class="logo">
+            <img src="Skjermbilde 2025-09-28 kl. 22.55.19.png" alt="logo" />
+            <a href="">Emma</a>
+          </div>
+
+          <!-- Short About -->
+          <p>
+            Jeg er en bachelorstudent i informasjonsvitenskap ved UIB, 
+                med en genuin interesse for å utvikle digitale løsninger.
+          </p>
+
+          <!-- Social Media -->
+          <div class="social-media-container">
+            <div class="social-media">
+            <a href="https://www.instagram.com/emmselle" >
+
+              <box-icon  color="#fff" type="logo" name="instagram"></box-icon> 
+            </a>
+
+            </div>
+            <div class="social-media">
+            <a href="https://www.linkedin.com/in/emma-sellevoll-411512347" > 
+
+              <box-icon color="#fff" name="linkedin" type="logo"></box-icon>
+            </a>
+
+            </div>
+            <div class="social-media">
+            <a href="https://www.instagram.com/emmselle" >  
+              <box-icon
+                color="#fff"
+                name="facebook-circle"
+                type="logo"
+              ></box-icon>
+            </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="link-container">
+          <div class="information">
+            <h1>Skill</h1>
+            <ul>
+              <li>
+                <a href="#">HTML, CSS, JS</a>
+              </li>
+              <li>
+                <a href="#">Pyton</a>
+              </li>
+              <li>
+                <a href="#">Java, JSON</a>
+              </li>
+              <li>
+                <a href="#">SQL, XML</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="resource">
+            <h1>Kontakt</h1>
+            <ul>
+              <li>
+                <a href="#">Tlf: +47 94895479</a>
+              </li>
+              <li>
+                <a href="#">Emma.sellevoll@gmail.com</a>
+              </li>
+              <li>
+                <a href="#">Oslo/ Bergen</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="navigation">
+            <h1>Navigasjon</h1>
+            <ul>
+              <li>
+                <a href="#">Hjem</a>
+              </li>
+              <li>
+                <a href="#">Om meg</a>
+              </li>
+              <li>
+                <a href="#">Skill</a>
+              </li>
+              <li>
+                <a href="#">Prosjekter</a>
+              </li>
+              <li>
+                <a href="#">Kontakt</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <!-- Box Icon -->
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
